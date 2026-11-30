@@ -26,7 +26,7 @@
 %    - Element-by-element dot operators: .*, ./, .^
 %    - Dimension compatibility rules (Linear Algebra vs Array math)
 
-% 6. Basic Matrix Functions (Temel Matris Fonksiyonları)
+% 6. Basic Matrix Functions 
 
 
 %Row and column vectors
